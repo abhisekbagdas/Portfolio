@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="../source/projectStyle.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- =====BOX ICONS===== -->
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="shortcut icon" href="../../images/icomMe_Abhisek.png" type="image/x-icon">
+
+
+    <meta name="google-site-verification" content="j--wno8y6f46HtbXPwXidmCKZvUvvlDH4Ry3MIrlzHU" />
+    <meta name="description"
+        content="This website is my portfolio. I'll be adding new features and new projects as I created new projects.">
+    <meta name="keywords"
+        content="portfolio, portfolio website, web development, website, graphic design, Abhisek Bagdas, Abhishek Bagdas, Abhisek, Bagdas, Abhisek Bagdash, Abhishek Bagdash SEO">
+    <meta name="author" content="Abhisek Bagdas">
+    <meta name="robots" content="index, follow"> <!-- Allows search engines to index and follow links -->
+    <meta name="theme-color" content="#ffffff"> <!-- Browser theme color -->
+    <!-- Social Media Open Graph Tags -->
+    <meta property="og:title" content="Abhisek Bagdas">
+    <meta property="og:description"
+        content="Hey everyone I'm Abhisek Bagdas. This website is my portfolio. I'll be adding new features and new projects as I created new projects.">
+    <meta property="og:image" content="https://www.abhisekbagdas.com.np">
+    <!-- Full URL of your website's share image -->
+    <meta property="og:url" content="https://www.abhisekbagdas.com.np">
+    <meta property="og:type" content="website">
+    <title>Projects - Abhisek Bagdas</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YDEZGHZ0SS"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-YDEZGHZ0SS');
+    </script>
+</head>
+
+<body>
+    <!--===== HEADER =====-->
+    <!-- <header class="l-header">
+        <nav class="nav bd-grid">
+            <div>
+                <a href="../../index.html" class="nav__logo">Abhisek</a>
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="../../index.html" class="nav__link ">Home</a></li>
+                    <li class="nav__item"><a href="../../index.html#about" class="nav__link">About</a></li> -->
+    <!-- <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                        <li class="nav__item"><a href="#work" class="nav__link">Work</a></li> -->
+    <!-- <li class="nav__item"><a href="../../index.html#contact" class="nav__link">Contact</a></li>
+                    <li class="nav__item"><a href="./project.html" class="nav__link active-link">Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </nav>
+    </header> -->
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 nav-hidden"style="margin-top: 60px;">
+        <div class="w-full px-6 lg:px-12 py-4 backdrop-blur-md bg-white/70 border-b border-gray-200/50">
+            <div class="flex items-center justify-between">
+                <a href="../../index.html" class="font-display font-bold text-xl tracking-tight scramble-text"
+                    data-text="Abhisek Bagdas">Abhisek Bagdas</a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="../../index.html#about"
+                        class="text-sm font-medium text-gray-600 hover:text-black transition-colors link-hover">About</a>
+                    <a href="./project.html"
+                        class="text-sm font-medium text-gray-600 hover:text-black transition-colors link-hover">Projects</a>
+                    <a href="../../index.html#contact"
+                        class="text-sm font-medium text-gray-600 hover:text-black transition-colors link-hover">Contact</a>
+                </div>
+                <button id="menuBtn" class="md:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5">
+                    <span class="w-6 h-0.5 bg-black transition-transform duration-300" id="menuLine1"></span>
+                    <span class="w-6 h-0.5 bg-black transition-opacity duration-300" id="menuLine2"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="mobile-menu fixed inset-0 bg-white z-40 flex items-center justify-center">
+        <div class="text-center">
+            <a href="../../index.html#about" class="block text-4xl font-display font-bold mb-6 mobile-link">About</a>
+            <a href="./project.html"
+                class="block text-4xl font-display font-bold mb-6 mobile-link">Projects</a>
+            <a href="../../index.html#contact" class="block text-4xl font-display font-bold mobile-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- <============================BODY SECTION====================> -->
+    <div class="project-name-container" style="margin-top: 80px;">
+        <div class="project">
+            <img src="../projectAssets/HappyNewYear.png" alt="Happy New Year">
+            <div class="project-title">Happy New Year</div>
+            <button><a href="../source/happy_new_year/newyear.html">View Project Now</a></button>
+        </div>
+        <div class="project">
+            <img src="../projectAssets/CarGame.png" alt="Car Game">
+            <div class="project-title">Car Game 😅</div>
+            <button><a href="../source/game/game01/game.html">View Project</a></button>
+        </div>
+        <div class="project">
+            <img src="../projectAssets/Letter_Animation.png" alt="Letter_Animation">
+            <div class="project-title">Letter Animation</div>
+            <button><a href="../source/LetterAnimation/letterAnimation.html">View Project</a></button>
+        </div>
+        <!-- <div class="project">
+            <img src="https://picsum.photos/200/300" alt="HTML Book">
+            <div class="project-title">Learning HTML</div>
+            <button><a href="../source/happy-new-year/index.html">View Project</a></button>
+        </div>
+        <div class="project">
+            <img src="https://picsum.photos/200/300" alt="CSS Book">
+            <div class="project-title">CSS Mastery</div>
+            <button><a href="../source/happy-new-year/index.html">View Project</a></button>
+        </div> -->
+    </div>
+    <!-- Footer -->
+    <footer class="py-12 px-6 lg:px-12 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="font-display font-bold text-xl">Abhisek Bagdas</div>
+            <div class="text-sm text-gray-500">© 2024 Abhisek Bagdas. All rights reserved.</div>
+            <div class="flex items-center gap-6">
+                <a href="#" class="text-sm text-gray-500 hover:text-black transition-colors link-hover">Privacy</a>
+                <a href="#" class="text-sm text-gray-500 hover:text-black transition-colors link-hover">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../main.js"></script>
+</body>
+
+</html>

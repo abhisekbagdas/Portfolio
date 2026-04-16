@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhisek Bagdas — Developer & Designer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+
+  </style>
+</head>
+
+<body>
+  <!-- Grain overlay -->
+  <div class="grain"></div>
+
+  <!-- Progress bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot hidden md:block" id="cursorDot"></div>
+  <div class="cursor-outline hidden md:block" id="cursorOutline"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 nav-hidden">
+    <div class="w-full px-6 lg:px-12 py-4 backdrop-blur-md bg-white/70 border-b border-gray-200/50">
+      <div class="flex items-center justify-between">
+        <a href="#" class="font-display font-bold text-xl tracking-tight scramble-text"
+          data-text="Abhisek Bagdas">Abhisek Bagdas</a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#about"
+            class="text-sm font-medium text-gray-600 hover:text-black transition-colors link-hover">About</a>
+          <a href="./projects/source/project.html"
+            class="text-sm font-medium text-gray-600 hover:text-black transition-colors link-hover">Projects</a>
+          <a href="#contact"
+            class="text-sm font-medium text-gray-600 hover:text-black transition-colors link-hover">Contact</a>
+        </div>
+        <button id="menuBtn" class="md:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5">
+          <span class="w-6 h-0.5 bg-black transition-transform duration-300" id="menuLine1"></span>
+          <span class="w-6 h-0.5 bg-black transition-opacity duration-300" id="menuLine2"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="mobile-menu fixed inset-0 bg-white z-40 flex items-center justify-center">
+    <div class="text-center">
+      <a href="#about" class="block text-4xl font-display font-bold mb-6 mobile-link">About</a>
+      <a href="./projects/source/project.html" class="block text-4xl font-display font-bold mb-6 mobile-link">Projects</a>
+      <a href="#contact" class="block text-4xl font-display font-bold mobile-link">Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="min-h-screen flex flex-col justify-between px-6 lg:px-12 pt-8 pb-12">
+    <!-- Header -->
+    <header class="flex items-center justify-between mb-20">
+      <div class="font-display font-bold text-xl tracking-tight scramble-text" data-text="Abhisek Bagdas">Abhisek Bagdas
+      </div>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#about"
+          class="text-sm font-medium text-gray-600 hover:text-black transition-colors link-hover">About</a>
+        <a href="./projects/source/project.html"
+          class="text-sm font-medium text-gray-600 hover:text-black transition-colors link-hover">Projects</a>
+        <a href="#contact"
+          class="text-sm font-medium text-gray-600 hover:text-black transition-colors link-hover">Contact</a>
+      </div>
+      <div class="hidden md:block text-sm text-gray-500">Developer & Designer</div>
+    </header>
+
+    <!-- Main Hero Content -->
+    <div class="flex-1 flex flex-col justify-center max-w-6xl">
+      <div class="overflow-hidden mb-4">
+        <h1 class="reveal-text font-display text-5xl sm:text-7xl lg:text-9xl font-bold leading-none tracking-tighter">
+          Creative
+        </h1>
+      </div>
+      <div class="overflow-hidden mb-4">
+        <h1
+          class="reveal-text font-display text-5xl sm:text-7xl lg:text-9xl font-bold leading-none tracking-tighter text-gray-400">
+          Developer
+        </h1>
+      </div>
+      <div class="overflow-hidden">
+        <h1 class="reveal-text font-display text-5xl sm:text-7xl lg:text-9xl font-bold leading-none tracking-tighter">
+          Based in <span class="italic font-light">Nepal</span>
+        </h1>
+      </div>
+    </div>
+
+    <!-- Hero Footer -->
+    <div class="flex flex-col md:flex-row items-start md:items-end justify-between gap-8 mt-20">
+      <div class="max-w-md">
+        <p class="text-gray-600 text-lg leading-relaxed scroll-reveal">
+          I build robust web applications and design elegant user interfaces.
+          Specialized in full-stack development with Java, Python, and modern web technologies.
+        </p>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="./projects/source/project.html"
+          class="btn-hover magnetic px-8 py-4 bg-black text-white rounded-full font-medium text-sm hover:bg-gray-800 transition-colors"
+          data-text="View Now">
+          <span>View Projects</span>
+        </a>
+        <a href="#contact"
+          class="btn-hover magnetic px-8 py-4 border border-gray-300 text-black rounded-full font-medium text-sm hover:border-gray-400 transition-colors"
+          data-text="Click">
+          <span>Let's Talk</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="w-full bg-black text-white py-6 overflow-hidden">
+    <div class="animate-marquee whitespace-nowrap flex gap-8 items-center">
+      <span class="text-xl font-display font-medium italic">Web Development</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">Web Design</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">Python</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">Java</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">JavaScript</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">UI Branding</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">MySQL</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">Oracle SQL Plus</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">Web Development</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">Web Design</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">Python</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">Java</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">JavaScript</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">UI Branding</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">MySQL</span>
+      <span class="text-gray-500">—</span>
+      <span class="text-xl font-display font-medium italic">Oracle SQL Plus</span>
+      <span class="text-gray-500">—</span>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="py-32 px-6 lg:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-start">
+        <!-- Left: Text -->
+        <div class="order-2 lg:order-1">
+          <span class="text-sm font-medium text-gray-400 uppercase tracking-wider mb-6 block scroll-reveal">About
+            Me</span>
+          <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-8 scroll-reveal">
+            Building digital solutions with code and creativity
+          </h2>
+          <div class="space-y-6 text-gray-600 text-lg leading-relaxed scroll-reveal">
+            <p>
+              I'm Abhisek Bagdas, a passionate developer and designer specializing in
+              web development, application programming, and database management. With expertise
+              in Java, Python, and modern web technologies, I create robust and scalable solutions.
+            </p>
+            <p>
+              My approach combines clean code with thoughtful design. Whether it's building
+              full-stack applications, designing intuitive interfaces, or optimizing database
+              performance, I bring dedication and attention to detail to every project.
+            </p>
+          </div>
+
+          <!-- Stats -->
+          <div class="grid grid-cols-3 gap-8 mt-12 pt-12 border-t border-gray-200 scroll-reveal">
+            <div>
+              <div class="font-display text-4xl font-bold mb-2 counter" data-target="3">0</div>
+              <div class="text-sm text-gray-500">Projects Completed</div>
+            </div>
+            <div>
+              <div class="font-display text-4xl font-bold mb-2 counter" data-target="2">0</div>
+              <div class="text-sm text-gray-500">Happy Clients</div>
+            </div>
+            <div>
+              <div class="font-display text-4xl font-bold mb-2 counter" data-target="8">0</div>
+              <div class="text-sm text-gray-500">Technologies</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Image -->
+        <div class="order-1 lg:order-2 relative scroll-reveal">
+          <div class="relative overflow-hidden rounded-2xl">
+            <img src="./Assets/AbhisekBagdas.jpg" alt=" Abhisek Bagdas"
+              class="w-full h-auto object-cover aspect-[4/3]">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+          </div>
+          <!-- Floating card -->
+          <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-2xl shadow-xl animate-float">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-black rounded-full flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" class="w-5 h-5 text-white">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="font-display font-bold">Available for</div>
+                <div class="text-sm text-gray-500">Freelance work</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     <!-- Skills -->
+      <div class="mt-32 scroll-reveal">
+        <span class="text-sm font-medium text-gray-400 uppercase tracking-wider mb-8 block">Expertise</span>
+        <div class="flex flex-wrap gap-4">
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">Web Design</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">Web Development</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">Python</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">Java</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">JavaScript</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">UI Branding</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">MySQL</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">Oracle SQL Plus</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">HTML/CSS</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">Tailwind CSS</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">Database Design</span>
+          <span class="skill-tag px-6 py-3 bg-white border border-gray-200 rounded-full text-sm font-medium hover:border-gray-400 transition-colors">Git & GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Works Section -->
+  <section id="works" class="py-32 bg-gray-50">
+    <div class="px-6 lg:px-12 mb-16">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <span class="text-sm font-medium text-gray-400 uppercase tracking-wider mb-6 block scroll-reveal">Selected
+            Works</span>
+          <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold scroll-reveal">Featured Projects</h2>
+        </div>
+        <p class="text-gray-600 max-w-md scroll-reveal">
+          A selection of my recent projects in web development, application programming, and database solutions.
+        </p>
+      </div>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="px-6 lg:px-12">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8">
+        <!-- Project 1 -->
+        <a href="project-detail.html?id=1" class="project-card group cursor-pointer scroll-reveal block">
+          <div class="relative overflow-hidden rounded-2xl mb-6">
+            <img src="http://static.photos/technology/1024x576/101" alt="E-Commerce Platform"
+              class="project-image w-full aspect-[16/10] object-cover">
+            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-500"></div>
+            <div
+              class="absolute bottom-6 right-6 w-14 h-14 bg-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" class="w-5 h-5">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="flex items-start justify-between">
+            <div>
+              <h3 class="font-display text-2xl font-bold mb-2 group-hover:text-gray-600 transition-colors">E-Commerce
+                Platform</h3>
+              <p class="text-gray-500">Java • MySQL • Web Design</p>
+            </div>
+            <span class="text-sm text-gray-400">2024</span>
+          </div>
+        </a>
+
+        <!-- Project 2 -->
+        <a href="project-detail.html?id=2" class="project-card group cursor-pointer scroll-reveal block">
+          <div class="relative overflow-hidden rounded-2xl mb-6">
+            <img src="http://static.photos/minimal/1024x576/203" alt="Student Management System"
+              class="project-image w-full aspect-[16/10] object-cover">
+            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-500"></div>
+            <div
+              class="absolute bottom-6 right-6 w-14 h-14 bg-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" class="w-5 h-5">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="flex items-start justify-between">
+            <div>
+              <h3 class="font-display text-2xl font-bold mb-2 group-hover:text-gray-600 transition-colors">Student
+                Management System</h3>
+              <p class="text-gray-500">Python • Oracle SQL Plus</p>
+            </div>
+            <span class="text-sm text-gray-400">2024</span>
+          </div>
+        </a>
+
+        <!-- Project 3 -->
+        <a href="project-detail.html?id=3" class="project-card group cursor-pointer scroll-reveal block">
+          <div class="relative overflow-hidden rounded-2xl mb-6">
+            <img src="http://static.photos/workspace/1024x576/305" alt="Portfolio Website"
+              class="project-image w-full aspect-[16/10] object-cover">
+            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-500"></div>
+            <div
+              class="absolute bottom-6 right-6 w-14 h-14 bg-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" class="w-5 h-5">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="flex items-start justify-between">
+            <div>
+              <h3 class="font-display text-2xl font-bold mb-2 group-hover:text-gray-600 transition-colors">Portfolio
+                Website</h3>
+              <p class="text-gray-500">JavaScript • HTML/CSS • UI Branding</p>
+            </div>
+            <span class="text-sm text-gray-400">2023</span>
+          </div>
+        </a>
+
+        <!-- Project 4 -->
+        <a href="project-detail.html?id=4" class="project-card group cursor-pointer scroll-reveal block">
+          <div class="relative overflow-hidden rounded-2xl mb-6">
+            <img src="http://static.photos/fashion/1024x576/407" alt="Inventory Management"
+              class="project-image w-full aspect-[16/10] object-cover">
+            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-500"></div>
+            <div
+              class="absolute bottom-6 right-6 w-14 h-14 bg-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" class="w-5 h-5">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="flex items-start justify-between">
+            <div>
+              <h3 class="font-display text-2xl font-bold mb-2 group-hover:text-gray-600 transition-colors">Inventory
+                Management</h3>
+              <p class="text-gray-500">Java • MySQL • Web Development</p>
+            </div>
+            <span class="text-sm text-gray-400">2023</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- View All Button -->
+    <div class="mt-16 text-center px-6">
+      <a href="./projects/source/project.html"
+        class="btn-hover inline-flex items-center gap-2 px-8 py-4 border border-gray-300 rounded-full font-medium text-sm hover:border-gray-400 transition-colors"
+        data-text="View All Projects">
+        <span>View All Projects</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          class="w-4 h-4">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="py-32 px-6 lg:px-12">
+    <div class="max-w-7xl mx-auto">
+      <span class="text-sm font-medium text-gray-400 uppercase tracking-wider mb-16 block scroll-reveal">Services</span>
+
+      <div class="space-y-0 stagger-children">
+        <!-- Service 1 -->
+        <div class="group py-8 border-t border-gray-200 cursor-pointer">
+          <div class="flex items-start justify-between gap-8">
+            <div class="flex items-start gap-8">
+              <span class="font-display text-sm text-gray-400 pt-2">01</span>
+              <div>
+                <h3
+                  class="font-display text-3xl sm:text-4xl font-bold mb-2 group-hover:text-gray-600 transition-colors">
+                  Web Development</h3>
+                <p class="text-gray-500 max-w-xl">Building responsive and dynamic websites using HTML, CSS, JavaScript,
+                  and modern frameworks like Tailwind CSS.</p>
+              </div>
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.5"
+              class="w-8 h-8 transform group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="group py-8 border-t border-gray-200 cursor-pointer">
+          <div class="flex items-start justify-between gap-8">
+            <div class="flex items-start gap-8">
+              <span class="font-display text-sm text-gray-400 pt-2">02</span>
+              <div>
+                <h3
+                  class="font-display text-3xl sm:text-4xl font-bold mb-2 group-hover:text-gray-600 transition-colors">
+                  Application Development</h3>
+                <p class="text-gray-500 max-w-xl">Creating robust desktop and web applications using Java and Python
+                  with optimized performance.</p>
+              </div>
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.5"
+              class="w-8 h-8 transform group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="group py-8 border-t border-gray-200 border-b cursor-pointer">
+          <div class="flex items-start justify-between gap-8">
+            <div class="flex items-start gap-8">
+              <span class="font-display text-sm text-gray-400 pt-2">03</span>
+              <div>
+                <h3
+                  class="font-display text-3xl sm:text-4xl font-bold mb-2 group-hover:text-gray-600 transition-colors">
+                  Database Solutions</h3>
+                <p class="text-gray-500 max-w-xl">Designing and managing efficient database systems using MySQL and
+                  Oracle SQL Plus for optimal data handling.</p>
+              </div>
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.5"
+              class="w-8 h-8 transform group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="group py-8 border-b border-gray-200 cursor-pointer">
+          <div class="flex items-start justify-between gap-8">
+            <div class="flex items-start gap-8">
+              <span class="font-display text-sm text-gray-400 pt-2">04</span>
+              <div>
+                <h3
+                  class="font-display text-3xl sm:text-4xl font-bold mb-2 group-hover:text-gray-600 transition-colors">
+                  UI Branding</h3>
+                <p class="text-gray-500 max-w-xl">Creating cohesive visual identities and user interfaces that
+                  strengthen brand recognition and user engagement.</p>
+              </div>
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.5"
+              class="w-8 h-8 transform group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-32 bg-black text-white">
+    <div class="px-6 lg:px-12">
+      <div class="max-w-7xl mx-auto">
+        <span
+          class="text-sm font-medium text-gray-500 uppercase tracking-wider mb-16 block scroll-reveal">Testimonials</span>
+
+        <div class="grid md:grid-cols-2 gap-12 lg:gap-24 scroll-reveal">
+          <div>
+            <blockquote class="font-display text-2xl sm:text-3xl lg:text-4xl font-medium leading-tight mb-8">
+              "Abhisek is a rare talent who combines technical expertise with creative vision. The website he built for
+              us
+              exceeded all expectations."
+            </blockquote>
+            <div class="flex items-center gap-4">
+              <img src="./Assets/SamirKhati.jpeg" alt="Client" class="w-14 h-14 rounded-full object-cover">
+              <div>
+                <div class="font-medium"><a href="https://www.facebook.com/samir.pariyar.01232567890">Samir Khati</a>
+                </div>
+                <div class="text-sm text-gray-500">CEO, Khanikura</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <blockquote class="font-display text-2xl sm:text-3xl lg:text-4xl font-medium leading-tight mb-8">
+              "Working with Abhisek was a game-changer. He understood our vision and transformed it into a digital
+              experience that truly resonates."
+            </blockquote>
+            <div class="flex items-center gap-4">
+              <img src="./Assets/SobimShrestha.jpeg" alt="Client" class="w-14 h-14 rounded-full object-cover">
+              <div>
+                <div class="font-medium"><a href="https://www.facebook.com/sobim.shrestha63">Sobim Shrestha</a></div>
+                <div class="text-sm text-gray-500">Founder, IT Chatpat Wala</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-32 px-6 lg:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-16 lg:gap-24">
+        <!-- Left: Info -->
+        <div>
+          <span class="text-sm font-medium text-gray-400 uppercase tracking-wider mb-6 block scroll-reveal">Get in
+            Touch</span>
+          <h2 class="font-display text-4xl sm:text-5xl lg:text-7xl font-bold leading-tight mb-8 scroll-reveal">
+            Let's build something amazing together
+          </h2>
+          <p class="text-gray-600 text-lg leading-relaxed mb-12 scroll-reveal">
+            Have a project in mind? I'd love to hear about it. Let's discuss how we can turn your ideas into reality.
+          </p>
+
+          <div class="space-y-6 scroll-reveal">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" class="w-5 h-5">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="text-sm text-gray-500">Email</div>
+                <a href="mailto:abhisekbagdas@gmail.com" class="font-medium link-hover">abhisekbagdas@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" class="w-5 h-5">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <div class="text-sm text-gray-500">Location</div>
+                <span class="font-medium">Nepal</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="mt-12 pt-12 border-t border-gray-200 scroll-reveal">
+            <div class="text-sm text-gray-500 mb-4">Follow me</div>
+            <div class="flex gap-6">
+              <a href="https://www.facebook.com/abhisekbagdas"
+                class="text-gray-600 hover:text-black transition-colors link-hover">Facebook</a>
+              <a href="https://www.linkedin.com/in/abhisek-bagdas-6b4a75326/"
+                class="text-gray-600 hover:text-black transition-colors link-hover">LinkedIn</a>
+              <a href="https://github.com/abhisekbagdas"
+                class="text-gray-600 hover:text-black transition-colors link-hover">GitHub</a>
+              <a href="https://www.instagram.com/abhisekbagdas/"
+                class="text-gray-600 hover:text-black transition-colors link-hover">Instagram</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="scroll-reveal">
+          <form id="contactForm" class="space-y-6">
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+              <input type="text" required
+                class="w-full px-0 py-4 bg-transparent border-0 border-b border-gray-300 focus:border-black focus:ring-0 transition-colors text-lg"
+                placeholder="John Doe" style="padding: 2px;">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+              <input type="email" required
+                class="w-full px-0 py-4 bg-transparent border-0 border-b border-gray-300 focus:border-black focus:ring-0 transition-colors text-lg"
+                placeholder="john@example.com" style="padding: 2px;">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+              <textarea rows="4" required
+                class="w-full px-0 py-4 bg-transparent border-0 border-b border-gray-300 focus:border-black focus:ring-0 transition-colors text-lg resize-none"
+                placeholder="Tell me about your project..." style="padding: 2px;"></textarea>
+            </div>
+            <button type="submit"
+              class="btn-hover w-full md:w-auto px-12 py-5 bg-black text-white rounded-full font-medium text-sm hover:bg-gray-800 transition-colors"
+              data-text="Send Now!!!">
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 lg:px-12 border-t border-gray-200">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="font-display font-bold text-xl">Abhisek Bagdas</div>
+      <div class="text-sm text-gray-500">© 2024 Abhisek Bagdas. All rights reserved.</div>
+      <div class="flex items-center gap-6">
+        <a href="#" class="text-sm text-gray-500 hover:text-black transition-colors link-hover">Privacy</a>
+        <a href="#" class="text-sm text-gray-500 hover:text-black transition-colors link-hover">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
