@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Car Game - Abhisek Bagdas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="/projects/projectAssets/CarGame.png" type="image/x-icon">
+</head>
+
+<body>
+    <canvas id="gameCanvas"></canvas>
+    <div id="ui">
+        <div id="scoreDisplay">Score: 0</div>
+        <button id="menuBtn">☰</button>
+        <div id="menu">
+            <button id="pauseBtn">Pause</button>
+            <button id="resumeBtn">Resume</button>
+            <button id="restartBtn">Restart</button>
+            <label>Car Speed: <span id="carSpeedValue">5</span></label>
+            <input type="range" id="carSpeed" min="1" max="10" value="5">
+            <label>Obstacle Speed: <span id="obstacleSpeedValue">4</span></label>
+            <input type="range" id="obstacleSpeed" min="1" max="10" value="4">
+            <label>Car Color:</label>
+            <input type="color" id="carColor" value="#0000ff">
+            <button id="soundBtn">Toggle Sound</button>
+            <div>High Score: <span id="highScore">0</span></div>
+        </div>
+        <div id="levelButtons">
+            <button class="level-btn" data-level="easy">Easy</button>
+            <button class="level-btn" data-level="medium">Medium</button>
+            <button class="level-btn" data-level="hard">Hard</button>
+            <button class="level-btn" data-level="expert">Expert</button>
+            <button class="level-btn" data-level="insane">Insane</button>
+        </div>
+        <div id="controls">
+            <div class="ctrl-btn" id="leftBtn">◀️</div>
+            <div class="ctrl-btn" id="rightBtn">▶️</div>
+            <div class="ctrl-btn" id="upBtn">🔼</div>
+            <div class="ctrl-btn" id="downBtn">🔽</div>
+        </div>
+        <div id="startScreen">
+            <h1>🚗 Car Game</h1>
+            <p>Use Arrow keys/WASD or on-screen buttons to move</p>
+            <button id="startBtn">Start</button>
+        </div>
+    </div>
+
+    <script src="./game.js">
+    </script>
+</body>
+
+</html>
